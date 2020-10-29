@@ -3,3 +3,4 @@
 
 # pi sensor aansluiten 
 
+![aansluiting .png](https://github.com/PepsideMax/vogelkast/blob/main/pir_wiring.png)
