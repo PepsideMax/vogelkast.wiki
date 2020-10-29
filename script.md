@@ -1,0 +1,1 @@
+scripts voor een one click install 
