@@ -1,0 +1,1 @@
+hier komt de uitleg van de wifi instelling
