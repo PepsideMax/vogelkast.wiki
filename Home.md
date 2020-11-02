@@ -10,7 +10,9 @@
 * [regulator](https://www.amazon.com/GIARIDE-Controller-Battery-Intelligent-Regulator/dp/B0774CNK82)
 
 ## Opbouw 
-pi camera en pir sensor 
+pi camera en pir sensor [link](https://github.com/PepsideMax/vogelkast/wiki/pi-Wildcamera)
+batterij en zonnepanelen 
+
 # Installatie
 
 ## Camera instellen
