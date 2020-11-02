@@ -1,1 +1,1 @@
-temp
+![charge controller](https://github.com/PepsideMax/vogelkast/blob/main/charge%20controler.png)
