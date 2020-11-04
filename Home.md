@@ -25,7 +25,7 @@ Voor file sharing heb ik owncloud gebruikt om zo vanop afstand toch aan de video
 Omdat er niet meteen een wifi verbinding is in het bos heb ik de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud.
 
 ## script
-voor de geïnteresseerden en men eigen gemak heb ik een kort Shellscript geschreven om een soort one click install te hebben van dit project.
+voor de geïnteresseerden en men eigen gemak heb ik een kort Shellscript geschreven om een soort one click install te hebben van dit project. 
 
 ## zonnepaneel
-Omdat er geen stroomvoorzieningen waren op de plek waar dit vogelhuis terecht komt heb ik ook een zonnepaneel voorzien.
+Omdat er geen stroomvoorzieningen waren op de plek waar dit vogelhuis terecht komt heb ik ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
