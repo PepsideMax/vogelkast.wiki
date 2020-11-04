@@ -11,7 +11,7 @@
 
 ## Opbouw 
 * pi camera en pir sensor [link](https://github.com/PepsideMax/vogelkast/wiki/pi-Wildcamera)
-* batterij en zonnepanelen 
+* batterij en zonnepanelen [link](https://github.com/PepsideMax/vogelkast/wiki/zon)
 
 # Installatie
 
