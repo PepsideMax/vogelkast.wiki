@@ -22,10 +22,10 @@ In dit project heb ik een pi camera gebruikt om opnames te maken van mijn vogel 
 Voor file sharing heb ik owncloud gebruikt om zo vanop afstand toch aan de video bestanden van de pi te kunnen zonder het vogel huisje open te moeten doen. [link](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
 
 ## wifi netwerk
-Omdat er niet meteen een wifi verbinding is in het bos heb ik de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud.
+Omdat er niet meteen een wifi verbinding is in het bos heb ik de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud. 
 
 ## script
-voor de geïnteresseerden en men eigen gemak heb ik een kort Shellscript geschreven om een soort one click install te hebben van dit project. 
+voor de geïnteresseerden en men eigen gemak heb ik een kort Shellscript geschreven om een soort one click install te hebben van dit project. [link](https://github.com/PepsideMax/vogelkast/wiki/script)
 
 ## zonnepaneel
 Omdat er geen stroomvoorzieningen waren op de plek waar dit vogelhuis terecht komt heb ik ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
