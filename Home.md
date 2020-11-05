@@ -19,7 +19,7 @@
 In dit project heb ik een pi camera gebruikt om opnames te maken van mijn vogel vanaf ze in het vogel huis is en maximaal 5 minuten lang. 
 
 ## bestand delen
-Voor file sharing heb ik owncloud gebruikt om zo vanop afstand toch aan de video bestanden van de pi te kunnen zonder het vogel huisje open te moeten doen.
+Voor file sharing heb ik owncloud gebruikt om zo vanop afstand toch aan de video bestanden van de pi te kunnen zonder het vogel huisje open te moeten doen. [link](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
 
 ## wifi netwerk
 Omdat er niet meteen een wifi verbinding is in het bos heb ik de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud.
