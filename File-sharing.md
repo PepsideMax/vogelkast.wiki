@@ -1,1 +1,2 @@
-ownclowd instellen en uitleggen
+ownCloud is gemaakt om serveronafhankelijke online opslagruimte aan te bieden wat in onsgeval zeer goed vanpas komt aangezien we geen internet verbinding hebben op onze pi eenmaal deze geïnstalleerd is in het bos. om owncloud te installeren kan je of het volgende bestand gebruiken **link**.
+voor u dit kan uitvoeren moet u wel eerst in het bestand config.php het nummer op lijn 8 (10.32.4.103) aanpassen naar u eigen ip adres (`hostname -I`). Voor u dan het bestand kan uitvoeren moet u nog `sudo chmod 755 owncloud.sh` doen en dan wachter tot het geïnstalleerd is. (om het uit te voeren `./owncloud.sh`)   
