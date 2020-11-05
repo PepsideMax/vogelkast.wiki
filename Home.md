@@ -16,7 +16,7 @@
 # Installatie
 
 ## Camera instellen
-In dit project heb ik een pi camera gebruikt om opnames te maken van mijn vogel vanaf ze in het vogel huis is en maximaal 5 minuten lang. 
+In dit project heb ik een pi camera gebruikt om opnames te maken van mijn vogel vanaf ze in het vogel huis is en maximaal 5 minuten lang. [link](https://github.com/PepsideMax/vogelkast/wiki/wildcamera-explained)
 
 ## bestand delen
 Voor file sharing heb ik owncloud gebruikt om zo vanop afstand toch aan de video bestanden van de pi te kunnen zonder het vogel huisje open te moeten doen. [link](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
