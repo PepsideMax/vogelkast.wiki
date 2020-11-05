@@ -9,3 +9,4 @@ voor u dit kan uitvoeren moet u wel eerst in het bestand config.php het nummer o
 ***
 # na installatie 
 Dan moet u met een ander toestel op hetzelfde netwerk naar het ip adres surfen dat u daar net ingesteld heb en zult u op de owncloud pagina terecht komen. hier maakt u dan een account op aan dit zal even duren om aan te maken maar eenmaal dat het is aangmaakt. Kan u zich inloggen en komt u op het overzichtsscherm terecht hier in de rechter boven hoek staat de gekozen gebruikersnaam na hier op te klikken kan u naar instellingen navigeren. In instellingen klikt u op storage. Hier staat dan addstorage door hier op te klikken en local te selecteren kan u gekozen mappen vanop het systeem toevoegen door de path hier naartoe toe te voegen. 
+![owncloud settings](https://github.com/PepsideMax/vogelkast/blob/main/Settings%20-%20ownCloud.png)
