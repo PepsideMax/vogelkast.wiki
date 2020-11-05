@@ -17,12 +17,11 @@ om een wildcamera te gebruiken heb ik een python script geschreven dat er als vo
     			`toggel = False `
     			`print("recording started")`
     	`if pir.motion_detected == False:`
-		 `if toggel == False: `
+		`if toggel == False: `
 			`camera.stop_recording()`
 			`teller = 0 `
 			`toggel = True`
 	        `if toggel == True:`
-
 		        `sleep(1)`
 		        `teller = teller +1`
          		`print(teller)`
