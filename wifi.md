@@ -1,1 +1,1 @@
-hier komt de uitleg van de wifi instelling
+De pi word ingesteld als een gateway om zo een soort internet verbinding te maken en heb ik gedaan aan de hand van een tutorial [link](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md).
