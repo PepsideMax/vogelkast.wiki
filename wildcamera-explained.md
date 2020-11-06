@@ -1,7 +1,7 @@
 om een wildcamera te gebruiken heb ik een python script geschreven dat er als volgt uit ziet en ook terug te vinden is .
 
-    `from datetime import datetime`
-    `from picamera import PiCamera`
+    from datetime import datetime
+    from picamera import PiCamera
     `from time import sleep `
     `from gpiozero import MotionSensor`
 
