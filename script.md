@@ -1,6 +1,8 @@
 # Voor installatie 
 
-passen we picture.py aan om de opgenomen video's in de zelf verkozen map te krijgen dit moet door de lijn 
+eert moeten we er voor zorgen dat de camera module gebruikt mag worden door de pi dit doen we in de raspi-config (sudo reaspi-config) in interfacing options staat als eerst camera dit moet naar enabled gezet worden.
+
+dan passen we picture.py aan om de opgenomen video's in de zelf verkozen map te krijgen dit moet door de lijn 
 
 `    camera.start_recording('/mnt/USBdrive/movie%s.h264' %dt_string)  `
 
