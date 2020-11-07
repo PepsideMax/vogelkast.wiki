@@ -12,5 +12,5 @@ dan voor u het besand oneklick.sh kan uitvoeren moeten we eerst deze de rechten 
 
 Na dit te doen gewoon ./onklick.sh en dan word het bestand uitgevoerd 
 # Na installatie 
-Moet u eerst terug met u pi verbinden (indien u ssh gebruikt) deze zal tussen de wifi netwerken staan als vogelhuis of de zelf ingestelde naam met dan als wachtwoord steenuiltje. 
-Eenmaal 
+Mls het programma eenmaal is afgerond moet u eerst terug met u pi verbinden (indien u ssh gebruikt) deze zal tussen de wifi netwerken staan als vogelhuis of de zelf ingestelde naam met dan als wachtwoord steenuiltje. 
+Na verbinding te maken kan u in de internet browser zoeken naar de site 192.168.69.1 hier kan u dan een owncloud account aanmaken 
