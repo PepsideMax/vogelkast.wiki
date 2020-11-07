@@ -12,6 +12,7 @@ dan voor u het besand oneklick.sh kan uitvoeren moeten we eerst deze de rechten 
 
 Na dit te doen gewoon ./onklick.sh en dan word het bestand uitgevoerd 
 # Na installatie 
-Mls het programma eenmaal is afgerond moet u eerst terug met u pi verbinden (indien u ssh gebruikt) deze zal tussen de wifi netwerken staan als vogelhuis of de zelf ingestelde naam met dan als wachtwoord steenuiltje. 
+Mls het programma eenmaal is afgerond moet u eerst terug met u pi verbinden deze zal tussen de wifi netwerken staan als vogelhuis of de zelf ingestelde naam met dan als wachtwoord steenuiltje. 
+
 Na verbinding te maken kan u in de internet browser zoeken naar de site 192.168.69.1 hier maakt u dan een account op aan dit zal even duren om aan te maken maar eenmaal dat het is aangmaakt. Kan u zich inloggen en komt u op het overzichtsscherm terecht hier in de rechter boven hoek staat de gekozen gebruikersnaam na hier op te klikken kan u naar instellingen navigeren. In instellingen klikt u op storage. Hier staat dan addstorage door hier op te klikken en local te selecteren kan u gekozen mappen vanop het systeem toevoegen door de path hier naartoe toe te voegen. 
 ![owncloud settings](https://github.com/PepsideMax/vogelkast/blob/main/Settings%20-%20ownCloud.png)
