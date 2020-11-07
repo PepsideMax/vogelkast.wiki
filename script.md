@@ -6,6 +6,7 @@ passen we picture.py aan om de opgenomen video's in de zelf verkozen map te krij
 om een eigen naam en wachtwoord te geven aan het gemaakte wifi netwerk kan u in de hostapd.conf door het gene dat achter ssid en wpa_passphrase staat aan te passen. 
 dan voor u het besand oneklick.sh kan uitvoeren moeten we eerst deze de rechten geven met het volgende commando
     sudo chmod 755 oneklick.sh  
-na dit te doen gewoon ./onklick.sh en dan word het bestand uitgevoerd 
+Na dit te doen gewoon ./onklick.sh en dan word het bestand uitgevoerd 
 # Na installatie 
-moet u eerst terug met u pi verbinden (indien u ssh gebruikt) 
+Moet u eerst terug met u pi verbinden (indien u ssh gebruikt) deze zal tussen de wifi netwerken staan als vogelhuis of de zelf ingestelde naam met dan als wachtwoord steenuiltje. 
+Eenmaal 
