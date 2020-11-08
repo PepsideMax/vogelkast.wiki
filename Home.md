@@ -28,4 +28,4 @@ Omdat er niet meteen een wifi verbinding is in het bos werd de pi als wireless a
 Via deze link vind je een korte tutorial om dit project zelf te kunnen maken. [link](https://github.com/PepsideMax/vogelkast/wiki/script)
 
 ### zonnepaneel
-Omdat er geen stroomvoorzieningen waren op de plek waar dit vogelhuis terecht komt werd er ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
+Omdat er geen stroomvoorzieningen zijn op de plek waar dit vogelhuis terechtkomt, werd er ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
