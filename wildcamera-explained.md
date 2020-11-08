@@ -31,4 +31,4 @@ Om een wildcamera te gebruiken hebben we een python script geschreven dat er als
 			teller = 0
  			toggel = True
 
-Hier word er eerst een motion sensor uitgelezen die in het kastje bevestigd is na hier beweging op te zien zal de camera beginnen met opnemen in een bestand met als naam movie en dan de huidige datum en tijd. Dit is een h264 bestand u kan deze online omzetten naar een mp4 [hier](https://online-omzetten.nl/omvormer/h264-naar-mp4/) of om het rechtreeks in VLC te doen kan u de volgende [tutorial](https://support.reolink.com/hc/en-us/articles/360006937534-How-to-Play-Reolink-H-264-Videos-via-VLC-Player) volgen.
+Hier wordt er eerst een motion sensor uitgelezen die in het kastje bevestigd is. Na hier beweging op te zien zal de camera beginnen met opnemen in een bestand met als naam "movie" gevolgd door de datum en tijd. Dit is een h264 bestand dat online kan omgezet worden naar een mp4 [hier](https://online-omzetten.nl/omvormer/h264-naar-mp4/). Om het rechtstreeks in VLC te doen kan u de volgende [tutorial](https://support.reolink.com/hc/en-us/articles/360006937534-How-to-Play-Reolink-H-264-Videos-via-VLC-Player) volgen.
