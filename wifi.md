@@ -1,1 +1,1 @@
-De pi word ingesteld als een gateway om zo een soort internet verbinding te maken en heb ik gedaan aan de hand van een tutorial [link](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md).
+De pi wordt ingesteld als een gateway om een lokaal netwerk te maken. Dat hebben we gedaan aan de hand van deze tutorial [link](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md).
