@@ -16,16 +16,16 @@
 # Installatie
 
 ## Camera instellen
-In dit project heb ik een pi camera gebruikt om opnames te maken van mijn vogel vanaf ze in het vogel huis is en maximaal 5 minuten lang. [link](https://github.com/PepsideMax/vogelkast/wiki/wildcamera-explained)
+In dit project werd een pi camera gebruikt om opnames te maken van het vogelhuis van zodra er een vogel aanwezig is en maximaal 5 minuten lang. [link](https://github.com/PepsideMax/vogelkast/wiki/wildcamera-explained)
 
 ## bestand delen
-Voor file sharing heb ik owncloud gebruikt om zo vanop afstand toch aan de video bestanden van de pi te kunnen zonder het vogel huisje open te moeten doen. [link](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
+Voor file sharing werd owncloud gebruikt om zo vanop afstand toch aan de videobestanden van de pi te kunnen zonder het vogelhuisje open te moeten maken. [link](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
 
 ## wifi netwerk
-Omdat er niet meteen een wifi verbinding is in het bos heb ik de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud. [link](https://github.com/PepsideMax/vogelkast/wiki/wifi)
+Omdat er niet meteen een wifi verbinding is in het bos werd de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud. [link](https://github.com/PepsideMax/vogelkast/wiki/wifi)
 
-## script
-voor de geïnteresseerden en men eigen gemak heb ik een kort Shellscript geschreven om een soort one click install te hebben van dit project. [link](https://github.com/PepsideMax/vogelkast/wiki/script)
+## tutorial
+Via deze link vind je een korte tutorial om dit project zelf te kunnen maken. [link](https://github.com/PepsideMax/vogelkast/wiki/script)
 
 ## zonnepaneel
-Omdat er geen stroomvoorzieningen waren op de plek waar dit vogelhuis terecht komt heb ik ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
+Omdat er geen stroomvoorzieningen waren op de plek waar dit vogelhuis terecht komt werd er ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
