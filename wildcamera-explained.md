@@ -1,4 +1,4 @@
-om een wildcamera te gebruiken heb ik een python script geschreven dat er als volgt uit ziet en ook terug te vinden is .
+Om een wildcamera te gebruiken hebben we een python script geschreven dat er als volgt uitziet en ook [hier](https://github.com/PepsideMax/vogelkast/blob/main/picture.py) terug te vinden is.
 
     from datetime import datetime
     from picamera import PiCamera
