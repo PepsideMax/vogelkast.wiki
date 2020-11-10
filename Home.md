@@ -2,7 +2,7 @@
 
 
 ## Onderdelen 
-* [raspberry pi 4](https://www.raspberrypi.org/products/raspberry-pi-zero-w/?resellerType=home)
+* [raspberry pi zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/?resellerType=home)
 * [pir sensor](https://www.kiwi-electronics.nl/pir-bewegingssensor)
 * [pi camera](https://www.raspberrypi.org/products/camera-module-v2/?resellerType=home)
 * [zonnepaneel](https://www.amazon.com/GIARIDE-High-Efficiency-Monocrystalline-Connectors-Motorhome/dp/B076DRZCZ4?th=1)
