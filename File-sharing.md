@@ -1,5 +1,5 @@
 
-OwnCloud is gemaakt om serveronafhankelijke online opslagruimte aan te bieden, wat in ons geval zeer goed van pas komt aangezien we geen internet verbinding hebben op onze pi eenmaal deze geïnstalleerd is in het bos. Om owncloud apart te installeren kan je het volgende bestand gebruiken **link**.
+OwnCloud is gemaakt om serveronafhankelijke online opslagruimte aan te bieden, wat in ons geval zeer goed van pas komt aangezien we geen internet verbinding hebben op onze pi eenmaal deze geïnstalleerd is in het bos. Om owncloud apart te installeren kan je het volgende bestand gebruiken [link](https://github.com/PepsideMax/owncloud).
 
 ***
 
