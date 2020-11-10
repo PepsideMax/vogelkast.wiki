@@ -18,14 +18,14 @@
 ### Camera instellen
 In dit project werd een pi camera gebruikt om opnames te maken van het vogelhuis van zodra er een vogel aanwezig is en maximaal 5 minuten lang. [link](https://github.com/PepsideMax/vogelkast/wiki/wildcamera-explained)
 
-### bestand delen
+### Bestand delen
 Voor file sharing werd owncloud gebruikt om zo vanop afstand toch aan de videobestanden van de pi te kunnen zonder het vogelhuisje open te moeten maken. [link](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
 
-### wifi netwerk
+### Wifi netwerk
 Omdat er niet meteen een wifi verbinding is in het bos werd de pi als wireless acces point ingesteld om zo toch te kunnen verbinden en toegang te krijgen tot de owncloud. [link](https://github.com/PepsideMax/vogelkast/wiki/wifi)
 
-### tutorial
+### Tutorial
 Via deze link vind je een korte tutorial om dit project zelf te kunnen maken. [link](https://github.com/PepsideMax/vogelkast/wiki/script)
 
-### zonnepaneel
+### Zonnepaneel
 Omdat er geen stroomvoorzieningen zijn op de plek waar dit vogelhuis terechtkomt, werd er ook een zonnepaneel voorzien. [link](https://github.com/PepsideMax/vogelkast/wiki/stroomvoorziening)
