@@ -1,7 +1,7 @@
 * [home](https://github.com/PepsideMax/vogelkast/wiki)
 * [Opbouw](https://github.com/PepsideMax/vogelkast/wiki#opbouw)
 > - [pi Camera en pir](https://github.com/PepsideMax/vogelkast/wiki/pi-Wildcamera)
-> - [zonnepaneel](https://github.com/PepsideMax/vogelkast/wiki/zon)
+> - [zonnepaneel](https://github.com/PepsideMax/vogelkast/wiki/zonne-energie)
 * [Installatie](https://github.com/PepsideMax/vogelkast/wiki#installatie)
 > - [Wild Camera](https://github.com/PepsideMax/vogelkast/wiki/wildcamera-explained)
 > - [file sharing](https://github.com/PepsideMax/vogelkast/wiki/File-sharing)
